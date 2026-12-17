@@ -1,69 +1,80 @@
-# Hi there, I'm Nadin Tamang 👋
+
+# Hi, I'm Nadin Tamang.
+
+**Technology enthusiast. Curious mind. Builder.**
+
+I enjoy exploring technology, experimenting with ideas, and building
+things that interest me. Always curious about how things work and
+what can be done differently.
+
+Based in Kathmandu, Nepal.
+
+### Technologies & Tools
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=python,ts,js,java,cpp&theme=dark)](https://skillicons.dev)
+
+**Development**
+
+[![Development](https://skillicons.dev/icons?i=react,nextjs,vite,fastapi,django,flask&theme=dark)](https://skillicons.dev)
+
+**Databases**
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,firebase,supabase&theme=dark)](https://skillicons.dev)
+
+**AI & Data**
+
+[![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark)](https://skillicons.dev)
+
+**Infrastructure & Tools**
+
+[![Infrastructure](https://skillicons.dev/icons?i=docker,aws,cloudflare,vercel,git,githubactions,gitlab,jenkins&theme=dark)](https://skillicons.dev)
+
+**Hardware & IoT**
+
+[![Hardware](https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark)](https://skillicons.dev)
+
+<details>
+<summary>Full technical stack</summary>
+
+<br>
+
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python, TypeScript, JavaScript, Java, C++, SQL |
+| Frontend | React, Next.js, Vite, shadcn/ui |
+| Backend | FastAPI, Django, Flask, REST API, WebSocket |
+| Databases | PostgreSQL, MySQL, SQLite, Redis, Firebase, Supabase, Microsoft SQL Server |
+| Data Science | NumPy, Pandas, Matplotlib, Seaborn, Jupyter, Streamlit |
+| Machine Learning | Scikit-learn, TensorFlow, Keras, PyTorch |
+| Computer Vision | OpenCV, MediaPipe, InsightFace, ONNX |
+| Intelligent Systems | Hugging Face, LangChain, LangGraph, Claude API |
+| Testing | Playwright, Appium, Postman, Apidog, JMeter, Pytest, k6, BrowserStack |
+| Infrastructure | Docker, AWS, Heroku, Vercel, Cloudflare |
+| CI/CD | GitHub Actions, GitLab CI/CD, Jenkins |
+| Monitoring | Wazuh, Grafana, Sentry |
+| Development Tools | Git, GitHub, GitLab, VS Code, PyCharm, IntelliJ IDEA, Android Studio, Cursor |
+| AI Tooling | Claude Code, GitHub Copilot, Codex, Kiro |
+| Environment | WSL, SSH, uv, pip, pnpm |
+| Organization | Jira, Azure DevOps, Notion |
+| Hardware & IoT | Arduino, ESP32, Raspberry Pi, MQTT |
+
+</details>
+
+### GitHub Activity
 
 <div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A177F7&center=true&vCenter=true&width=940&lines=Python+Enthusiast+%F0%9F%90%8D;Building+Cool+Stuff+%E2%9A%A1)](https://git.io/typing-svg)
-
+  <img width="49%" src="https://github-readme-stats-gules-five-86.vercel.app/api?username=menaceXnadin&show_icons=true&theme=transparent&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img width="40%" src="https://github-readme-stats-gules-five-86.vercel.app/api/top-langs/?username=menaceXnadin&layout=compact&langs_count=8&theme=transparent&hide_border=true"/>
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=menaceXnadin&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="Contribution graph" src="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake.svg">
+</picture>
 
 ---
 
-<div align="center">
-
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-
-</div>
-
----
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-gules-five-86.vercel.app/api?username=menaceXnadin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-  <img height="180em" src="https://github-readme-stats-gules-five-86.vercel.app/api/top-langs/?username=menaceXnadin&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=menaceXnadin&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" /> 
-</div>
-
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/menaceXnadin/menaceXnadin/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-## 💡 Random Dev Quote
-
-<div align="center">
-  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-  
-### 💭 *"The best way to learn is by doing."*
-
-### ⭐ Thanks for visiting my profile!
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</div>
+<sub>Always learning. Always building.</sub>
